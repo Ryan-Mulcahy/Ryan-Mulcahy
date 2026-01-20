@@ -19,4 +19,4 @@ I'm a second-year student pursuing a BSc (Hons) in Software Development. I’m p
 
 🚀 Always learning: Better programming practices and modern tools
 
-🤝 Open to: Collaborating on beginner-friendly projects
+🤝 Currently working on Oddsmind as part of my Year 2 OOSD Semester 2 Project.
