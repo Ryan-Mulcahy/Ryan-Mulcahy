@@ -1,22 +1,37 @@
 # Ryan Mulcahy
 
-**`College Student | Software Development`**
+**`Software Development Student | AI & Computer Vision`**
 
-I'm a second-year student pursuing a BSc (Hons) in Software Development. I’m passionate about building software that solves real problems and helps me grow as a developer.
+Third-year BSc (Hons) Software Development student at SETU (South East
+Technological University), with a First Class Honours average. I build software
+that solves real problems — currently focused on applying AI and computer vision
+to a card-grading project developed through SETU's Student Inc accelerator.
 
-📘 Year 2 Modules:
-| **Semester 3**                         | **Semester 4**                         |
-| -------------------------------------- | -------------------------------------- |
-| Systems Analysis & Testing             | Assembly & C                           |
-| Object-Oriented Software Development 1 | Object-Oriented Software Development 2 |
-| Digital Logic                          | Web Programming & Databases 2          |
-| Web Programming & Databases 1          | Project Year 2 (Software Development)  |
-| Data Structures & Algorithms           | Discrete Structures                    |
+Before returning to study I spent seven years in insurance operations, so I bring
+a problem-solver's mindset and strong communication alongside the code.
 
+---
 
+🔭 **Currently building:** Grading Broker — an AI/computer-vision project for
+predicting trading-card grades (selected for SETU's Student Inc accelerator)
 
-💻 Interests: Coding projects, web development, and exploring new technologies
+🌱 **Learning:** Cloud Development, Software Engineering & Advanced Programming
+(Year 3), plus the Anthropic Academy AI developer certification and Python via
+100 Days of Code
 
-🚀 Always learning: Better programming practices and modern tools
+💻 **Working with:** Python · Java · JavaScript · C/C++ · PHP · SQL · Git · Linux
+· OpenCV
 
-🤝 Currently working on Oddsmind and Rysa Car Rentals.
+📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/ryan-e-mulcahy)
+
+---
+
+### 📚 Year 3 Modules
+
+| Semester 5                              | Semester 6                          |
+| --------------------------------------- | ----------------------------------- |
+| Cloud Development                       | Work Placement (Software Dev)       |
+| Advanced Programming                    | Project Year 3 (Software Dev)       |
+| Software Engineering                    | Semester Abroad                     |
+| Advanced Data Structures & Algorithms   |                                     |
+| Operating Systems                       |                                     |
