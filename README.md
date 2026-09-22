@@ -12,7 +12,7 @@ a problem-solver's mindset and strong communication alongside the code.
 
 ---
 
-🔭 **Currently building:** Grading Broker — an AI/computer-vision project for
+🔭 **Currently Researching\building:** Grading Broker — an AI/computer-vision project for
 predicting trading-card grades (selected for SETU's Student Inc accelerator)
 
 🌱 **Learning:** Cloud Development, Software Engineering & Advanced Programming
